@@ -1,0 +1,31 @@
+{
+  // Toutes les règles sont actives, sauf les exceptions ci-dessous.
+  "default": true,
+
+  // Longueur des lignes : désactivée.
+  // Chaque paragraphe est écrit sur une seule ligne, et une commande ne peut pas être coupée.
+  "MD013": false,
+
+  // HTML intégré : seulement les balises justifiées au document 10_20.5.
+  "MD033": {
+    "allowed_elements": ["details", "summary", "kbd", "br"]
+  },
+
+  // Texte de lien générique : la liste par défaut est en anglais.
+  "MD059": {
+    "prohibited_texts": ["cliquez ici", "ici", "lien", "en savoir plus", "plus"]
+  },
+
+  // Style des colonnes des tableaux : désactivée.
+  // La convention du cours écrit la ligne de délimitation |---|---|, sans aligner les colonnes.
+  "MD060": false,
+
+  // Titre de niveau 1 en première ligne : désactivée pour le wiki.
+  // Le wiki GitHub affiche le nom du fichier comme titre de la page.
+  // Une page commence donc par du texte ou par un titre de niveau 2 (document 11_22.4).
+  "MD041": false,
+
+  // Texte en gras utilisé comme titre : désactivée pour le wiki.
+  // La barre latérale regroupe les pages sous des libellés en gras (document 11_22.2).
+  "MD036": false
+}
